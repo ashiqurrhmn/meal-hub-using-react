@@ -1,0 +1,32 @@
+
+.food-card{
+    width: 300px;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    background-color: #d8d8d89d;
+}
+.food-card img{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.food-card h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.food-card button{
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 10px;
+}
